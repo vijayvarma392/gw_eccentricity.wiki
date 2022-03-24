@@ -6,7 +6,7 @@ The first meeting is at 4 pm Berlin time on Thu, Mar 24. Beware of Daylight savi
 
 ## Goals for the definition of eccentricity
 ### Short term goals
-* Standardize the definition of eccentricity and mean anomaly.
+* Standardize the definition of eccentricity and mean anomaly, at least for aligned-spin eccentric BBHs.
 * Should be defined using the waveform.
 * Should be suitable for NR, waveform models, PE, and Astro applications.
 * Should be a smooth function of the internal ecc/meanano definitions of NR/WF models.

@@ -15,3 +15,4 @@ The first meeting is at 4 pm Berlin time on Thu, Mar 24. Beware of Daylight savi
 ### Long term goals
 * Should work for small and large eccentricities.
 * Should generalize to precessing eccentric binaries.
+* Would be nice if it smoothly connects bound -> unbound cases (for dynamic capture)

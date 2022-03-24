@@ -9,6 +9,7 @@ The first meeting is at 4 pm Berlin time on Thu, Mar 24. Beware of Daylight savi
 * Standardize the definition of eccentricity and mean anomaly.
 * Should be defined using the waveform.
 * Should be suitable for NR, waveform models, PE, and Astro applications.
+* Should be a smooth function of the internal ecc/meanano definitions of NR/WF models.
 * Come up with a Python implementation that can be easily used in postprocessing.
 ### Long term goals
 * Should work for small and large eccentricities.

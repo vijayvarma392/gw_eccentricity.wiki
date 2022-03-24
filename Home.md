@@ -13,6 +13,7 @@ The first meeting is at 4 pm Berlin time on Thu, Mar 24. Beware of Daylight savi
 * Should be a smooth function of the internal ecc/meanano definitions of NR/WF models.
 * Come up with a Python implementation that can be easily used in postprocessing.
 * Should be applicable to as large a subset of existing waveforms/NR codes as possible.
+* Should be robust (i.e. work with very low failure rate)
 ### Long term goals
 * Should work for small and large eccentricities.
 * Should generalize to precessing eccentric binaries.

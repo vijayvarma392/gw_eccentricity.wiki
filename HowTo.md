@@ -13,3 +13,6 @@ Use the convention when adding your eccentricity definition. The class should be
 
 ## Adding a general definition
 If the definition you are using does not depend on the extrema in the omega, then your derived class should be based on the `eccDefinition` class and override the `measure_ecc` function.
+
+## Adding a new method to measureEccentricity
+Once you implement a definition, it should be added to the `measureEccentricity` wrapper. Include the method in the `get_available_methods`

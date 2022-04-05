@@ -1,4 +1,4 @@
-# Documentation on adding new eccentricity measurement classes.
+# Documentation on adding new eccentricity definitions.
 
 ## Adding a new eccentricity definition
 In order to add a new eccentricity measurement method, you need to add a new class definition in the `measureEccentricity` directory.   

@@ -1,18 +1,19 @@
-This is a place to document how to use/implement different modules and scripts in the package
+# Documentation on adding new eccentricity measurement classes.
 
-# Adding new eccentricity definition
-Depending on the definition one plans to use, one may use the `eccDefinition` or the `eccDefinitionUsingAmplitude` module as the base and write a derived class
+## Adding a new eccentricity definition
+In order to add a new eccentricity measurement method, you need to add a new class definition in the `measureEccentricity` directory.   
+Please follow the following conventions
+* All new classes should be derived from `eccDefinition` in `eccDefinition.py`, or one of its derived classes (like `eccDefinitionUsingAmplitude`).
+* The new class should be named `eccDefinitionUsingMethod` where `Method` is a suitable keyword for your method.
+* Once implemented, the new method should be added to the `get_available_methods()` function in the `measureEccentricity.py` wrapper.
+* See `notebook/measure_ecc_using_peaks_and_troughs.ipynb` for how to use various different methods.
 
 ## Adding a definition based on peaks and troughs in the omega
-In case your definition is based on using the omega at the peaks and troughs, you should start by writing a derived class using `eccDefinitionUsingAmplitude` as the base.
+If your definition is based on using the frequency (omega) at the peaks and troughs, you just need to do the following.
+* Override the `find_extrema()` member function to use whichever method you want to use to find the locations of peaks/troughs.
 
-Use the convention when adding your eccentricity definition. The class should be named `eccDefinitionUsingMethod` where `Method` is a suitable keyword for your method.
-
-* Override the `get_data_for_finding_extrema` function, it should return whatever data you want to use for finding the location of the extrema
-* Override the `find_extrema` function if necessary
+NOTE: This is what **Harald** needs to do to implement his method, and `eccDefinitionUsingFrequencyFits.py` is already set up for him to do this.
 
 ## Adding a general definition
-If the definition you are using does not depend on the extrema in the omega, then your derived class should be based on the `eccDefinition` class and override the `measure_ecc` function.
-
-## Adding a new method to measureEccentricity
-Once you implement a definition, it should be added to the `measureEccentricity` wrapper. Include the method in the `get_available_methods`
+If the definition you are using does not depend on the extrema in the omega, then:
+* Override the `measure_ecc` member function to use your method of measuring eccentricity.

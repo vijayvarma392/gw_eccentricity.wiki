@@ -1,7 +1,7 @@
 # Documentation on adding new eccentricity definitions.
 
 ## Adding a new eccentricity definition
-In order to add a new eccentricity measurement method, you need to add a new class definition in the `measureEccentricity` directory.   
+In order to add a new eccentricity definition, you need to add a new class definition in the `measureEccentricity` directory.   
 Please follow the following conventions
 * All new classes should be derived from `eccDefinition` in `eccDefinition.py`, or one of its derived classes (like `eccDefinitionUsingAmplitude`).
 * The new class should be named `eccDefinitionUsingMethod` where `Method` is a suitable keyword for your method.

@@ -6,7 +6,7 @@ Please follow the following conventions
 * New classes should be derived from `eccDefinition` in `eccDefinition.py`, or one of its derived classes (like `eccDefinitionUsingAmplitude`).
 * The new class should be named `eccDefinitionUsingMethod` where `Method` is a suitable keyword for your method.
 * Once implemented, the new method should be added to the `get_available_methods()` function in the `measureEccentricity.py` wrapper.
-* See `notebook/measure_ecc_using_peaks_and_troughs.ipynb` for how to use various different methods.
+* See `notebook/measure_eccentricity_demo.ipynb` for how to use various different methods.
 
 ### Adding a definition based on peaks and troughs in the omega
 If your definition is based on using the frequency (omega) at the peaks and troughs, you just need to do the following.

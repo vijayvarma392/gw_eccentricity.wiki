@@ -1,11 +1,11 @@
 # Documentation on adding new eccentricity definitions.
 
 ## Adding a new eccentricity definition
-All eccentricity definitions should be added to the `measureEccentricity` directory.   
+All eccentricity definitions should be added to the `gw_eccentricity` directory.   
 Please follow the following conventions
 * New classes should be derived from `eccDefinition` in `eccDefinition.py`, or one of its derived classes (like `eccDefinitionUsingAmplitude`).
 * The new class should be named `eccDefinitionUsingMethod` where `Method` is a suitable keyword for your method.
-* Once implemented, the new method should be added to the `get_available_methods()` function in the `measureEccentricity.py` wrapper.
+* Once implemented, the new method should be added to the `get_available_methods()` function in the `gw_eccentricity.py` wrapper.
 * See `notebook/measure_eccentricity_demo.ipynb` for how to use various different methods.
 
 ### Adding a definition based on peaks and troughs in the omega

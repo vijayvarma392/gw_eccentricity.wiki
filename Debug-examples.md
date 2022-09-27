@@ -1,0 +1,1 @@
+# Dropping extrema when a pair of extrema is found to be too close

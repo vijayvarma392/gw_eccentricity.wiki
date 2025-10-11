@@ -18,6 +18,6 @@ The overall goal is to come up with a definition of eccentricity that can be use
 * [x] Should be robust (i.e. work with very low failure rate)
 ### Long term goals
 * [x] Should work for small and large eccentricities.
-* [ ] Should generalize to precessing eccentric binaries.
+* [x] Should generalize to precessing eccentric binaries.
 * [ ] Would be nice if it smoothly connects bound -> unbound cases (for dynamic capture)
 * [ ] Have techniques that allow SXS BBH simulations to dial into specific standard-ecc/meanano as part of eccentricity tuning.

@@ -5,5 +5,20 @@ For long waveforms, it could be too expensive to measure eccentricity $e_\text{g
 The basic strategy is to use only a small segment of data around the reference point instead of using the full waveform. For reference time, this straightforward. For reference frequency, we need to do it in a few steps, which we discuss below.
 
 ### Reference time
+Given a reference time $t_{\text{ref}}$, we can take a given number of orbits $N_{\text{orbs}}$ around $t_{\text{ref}}$. We use the phase $\phi_{\text{gw}}$ which to identifiy the relevant segment of the waveform since $\phi_{\text{gw}}$ changes by $\approx 4\pi$ over one orbit. Thus, we can select $N_{\text{orbs}}$ long segement centered around $t_{\text{ref}}$.
+
+<img width="606" height="344" alt="Screenshot 2025-10-30 at 3 30 14 PM" src="https://github.com/user-attachments/assets/6d7611f9-0e6d-4a06-bd5e-7e4a3cfebd5f" />
+
 
 ### Reference frequnecy
+For measuring $e_{\text{gw}}$ at a reference frequency $f_{\text{ref}}$, selecting the relevant segment requires a map to go from $f_{\text{ref}}$ to the corresponding time $t_{\text{ref}}$ where $e_{\text{gw}}$ is to be measured. The issue is that such a one-to-one map is not available readily because the gravitational wave frequency $\omega_{\text{gw}}$ is not a monotonic function of time.
+
+To get a one-to-one map, the usual method is to build a orbit averaged frequency $\langle \omega_{\text{gw}}\rangle$ from the given waveform frequency $\omega_{\text{gw}}$ by finding the extrema first, see eq. 12 in [2302.11257](https://arxiv.org/pdf/2302.11257). However, it requires us to know the extrema already which we want to do only after we know which segment of the data to use. To avoid this problem, we use  a monotonic fit to the frequency data and use it as a proxy for the orbit averaged frequency. So the steps are:
+
+#### Build a monotonic frequency
+ - First we select a segment of the waveform bounded by the points where $f_{\text{ref}}$ crosses $\omega_{\text{gw}}/2/\pi$ for the first and  the last time.
+- We then fit a power law function inspired by leading order PN behaviour of frequency of quasicircular waveform. See III.C in [2302.11257](https://arxiv.org/pdf/2302.11257). We use `scipy.optimize.least_square` to do this fitting.
+We find the fit is very close to actual orbit average frequency.
+<img width="606" height="171" alt="Screenshot 2025-10-30 at 4 00 26 PM" src="https://github.com/user-attachments/assets/35cbec37-ed91-424c-b00b-b359f8c15a0a" />
+
+- We use the fit in the above step to get the corresponding $t_{\text{ref}}$ using eq. 14 in [2302.11257](https://arxiv.org/pdf/2302.11257).

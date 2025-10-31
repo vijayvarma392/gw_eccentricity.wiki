@@ -13,13 +13,10 @@ Given a reference time $t_{\text{ref}}$, we can take a given number of orbits $N
 
 <div align="center">
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 10 37 30 AM" src="https://github.com/user-attachments/assets/e069c6c5-e12e-48b7-9d08-503e4f4b4d4f" />
-
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 10 48 18 AM" src="https://github.com/user-attachments/assets/f19f15e8-ee05-4bf1-aad0-8851a30e7f7a" />
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 10 48 18 AM" src="https://github.com/user-attachments/assets/f19f15e8-ee05-4bf1-aad0-8851a30e7f7a" /> <br>
 
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 7 27 55 PM" src="https://github.com/user-attachments/assets/07d74645-272a-4268-ae8b-1c9728640368" />
-
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 7 24 14 PM" src="https://github.com/user-attachments/assets/af05378a-648b-4839-ba73-05f91212aae9" />
-
 </div>
 
 ### Reference frequency
@@ -40,6 +37,7 @@ We find the fit is very close to actual orbit average frequency.
 
 <div align="center">
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 11 30 49 AM" src="https://github.com/user-attachments/assets/902d2fce-94e7-49dc-9b1a-baaa4ae18c05" />
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 11 25 51 AM" src="https://github.com/user-attachments/assets/25a4a67e-cfb1-4337-aa7f-3b1f3ad891c9" />
-
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 11 25 51 AM" src="https://github.com/user-attachments/assets/25a4a67e-cfb1-4337-aa7f-3b1f3ad891c9" /> <br>
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 7 35 53 PM" src="https://github.com/user-attachments/assets/029ba5fd-8d7b-420a-bd6e-b6fed1f4b468" />
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 7 41 10 PM" src="https://github.com/user-attachments/assets/d12dfbce-39af-41a7-a94e-27f31f91c8ee" />
 </div>

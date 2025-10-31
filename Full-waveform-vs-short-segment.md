@@ -9,8 +9,9 @@ Given a reference time $t_{\text{ref}}$, we can take a given number of orbits $N
 
 <img width="606" height="344" alt="Screenshot 2025-10-30 at 3 30 14 PM" src="https://github.com/user-attachments/assets/6d7611f9-0e6d-4a06-bd5e-7e4a3cfebd5f" />
 
+<img width="606" height="515" alt="Screenshot 2025-10-31 at 10 37 30 AM" src="https://github.com/user-attachments/assets/e069c6c5-e12e-48b7-9d08-503e4f4b4d4f" />
 
-### Reference frequnecy
+### Reference frequency
 For measuring $e_{\text{gw}}$ at a reference frequency $f_{\text{ref}}$, selecting the relevant segment requires a map to go from $f_{\text{ref}}$ to the corresponding time $t_{\text{ref}}$ where $e_{\text{gw}}$ is to be measured. The issue is that such a one-to-one map is not available readily because the gravitational wave frequency $\omega_{\text{gw}}$ is not a monotonic function of time.
 
 To get a one-to-one map, the usual method is to build a orbit averaged frequency $\langle \omega_{\text{gw}}\rangle$ from the given waveform frequency $\omega_{\text{gw}}$ by finding the extrema first, see eq. 12 in [2302.11257](https://arxiv.org/pdf/2302.11257). However, it requires us to know the extrema already which we want to do only after we know which segment of the data to use. To avoid this problem, we use  a monotonic fit to the frequency data and use it as a proxy for the orbit averaged frequency. So the steps are:

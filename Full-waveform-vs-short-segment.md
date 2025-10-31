@@ -8,9 +8,12 @@ The basic strategy is to use only a small segment of data around the reference p
 Given a reference time $t_{\text{ref}}$, we can take a given number of orbits $N_{\text{orbs}}$ around $t_{\text{ref}}$. We use the phase $\phi_{\text{gw}}$ to identifiy the relevant segment of the waveform since $\phi_{\text{gw}}$ changes by $\approx 4\pi$ over one orbit.
 
 <div align="center">
-<img width="600" height="300" alt="Screenshot 2025-10-30 at 3 30 14 PM" src="https://github.com/user-attachments/assets/6d7611f9-0e6d-4a06-bd5e-7e4a3cfebd5f" />
+<img width="400" height="200" alt="Screenshot 2025-10-30 at 3 30 14 PM" src="https://github.com/user-attachments/assets/6d7611f9-0e6d-4a06-bd5e-7e4a3cfebd5f" />
 
-<img width="600" height="500" alt="Screenshot 2025-10-31 at 10 37 30 AM" src="https://github.com/user-attachments/assets/e069c6c5-e12e-48b7-9d08-503e4f4b4d4f" />
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 10 37 30 AM" src="https://github.com/user-attachments/assets/e069c6c5-e12e-48b7-9d08-503e4f4b4d4f" />
+
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 10 48 18 AM" src="https://github.com/user-attachments/assets/f19f15e8-ee05-4bf1-aad0-8851a30e7f7a" />
+
 </div>
 
 ### Reference frequency
@@ -21,7 +24,10 @@ To get a one-to-one map, the usual method is to build a orbit averaged frequency
 - First we select a segment of the waveform bounded by the points where $f_{\text{ref}}$ crosses $\omega_{\text{gw}}/2/\pi$ for the first and  the last time.
 - We then fit a power law function inspired by leading order PN behaviour of frequency of quasicircular waveform. See III.C in [2302.11257](https://arxiv.org/pdf/2302.11257). We use `scipy.optimize.least_square` to do this fitting.
 We find the fit is very close to actual orbit average frequency.
+
+<div align="center">
 <img width="606" height="171" alt="Screenshot 2025-10-30 at 4 00 26 PM" src="https://github.com/user-attachments/assets/35cbec37-ed91-424c-b00b-b359f8c15a0a" />
+</div>
 
 - We use the fit in the above step to get the corresponding $t_{\text{ref}}$ using eq. 14 in [2302.11257](https://arxiv.org/pdf/2302.11257).
 - Once we have $t_{\text{ref}}$, for the given $f_{\text{ref}}$, we select $N_{\text{orbs}}$ around $t_{\text{ref}}$ using the method described for [reference time](https://github.com/vijayvarma392/gw_eccentricity/wiki/Full-waveform-vs-short-segment#reference-time).

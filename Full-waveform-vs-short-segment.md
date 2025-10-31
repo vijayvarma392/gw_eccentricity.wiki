@@ -19,5 +19,6 @@ To get a one-to-one map, the usual method is to build a orbit averaged frequency
 - We then fit a power law function inspired by leading order PN behaviour of frequency of quasicircular waveform. See III.C in [2302.11257](https://arxiv.org/pdf/2302.11257). We use `scipy.optimize.least_square` to do this fitting.
 We find the fit is very close to actual orbit average frequency.
 <img width="606" height="171" alt="Screenshot 2025-10-30 at 4 00 26 PM" src="https://github.com/user-attachments/assets/35cbec37-ed91-424c-b00b-b359f8c15a0a" />
+
 - We use the fit in the above step to get the corresponding $t_{\text{ref}}$ using eq. 14 in [2302.11257](https://arxiv.org/pdf/2302.11257).
-- Once we have $t_{\text{ref}}$, for the given $f_{\text{ref}}$, we select $N_{\text{orbs}}$ around $t_{\text{ref}}$ using the method describes in 
+- Once we have $t_{\text{ref}}$, for the given $f_{\text{ref}}$, we select $N_{\text{orbs}}$ around $t_{\text{ref}}$ using the method described for [reference time](https://github.com/vijayvarma392/gw_eccentricity/wiki/Full-waveform-vs-short-segment#reference-time).

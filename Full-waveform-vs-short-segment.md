@@ -33,3 +33,9 @@ We find the fit is very close to actual orbit average frequency.
 
 - We use the fit in the above step to get the corresponding $t_{\text{ref}}$ using eq. 14 in [2302.11257](https://arxiv.org/pdf/2302.11257).
 - Once we have $t_{\text{ref}}$, for the given $f_{\text{ref}}$, we select $N_{\text{orbs}}$ around $t_{\text{ref}}$ using the method described for [reference time](https://github.com/vijayvarma392/gw_eccentricity/wiki/Full-waveform-vs-short-segment#reference-time).
+
+<div align="center">
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 11 30 49 AM" src="https://github.com/user-attachments/assets/902d2fce-94e7-49dc-9b1a-baaa4ae18c05" />
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 11 25 51 AM" src="https://github.com/user-attachments/assets/25a4a67e-cfb1-4337-aa7f-3b1f3ad891c9" />
+
+</div>

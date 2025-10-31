@@ -16,10 +16,9 @@ Given a reference time $t_{\text{ref}}$, we can take a given number of orbits $N
 
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 10 48 18 AM" src="https://github.com/user-attachments/assets/f19f15e8-ee05-4bf1-aad0-8851a30e7f7a" />
 
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 7 24 14 PM" src="https://github.com/user-attachments/assets/af05378a-648b-4839-ba73-05f91212aae9" />
-
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 7 27 55 PM" src="https://github.com/user-attachments/assets/07d74645-272a-4268-ae8b-1c9728640368" />
 
+<img width="400" height="350" alt="Screenshot 2025-10-31 at 7 24 14 PM" src="https://github.com/user-attachments/assets/af05378a-648b-4839-ba73-05f91212aae9" />
 
 </div>
 

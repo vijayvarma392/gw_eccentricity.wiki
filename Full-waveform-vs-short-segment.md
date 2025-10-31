@@ -7,9 +7,11 @@ The basic strategy is to use only a small segment of data around the reference p
 ### Reference time
 Given a reference time $t_{\text{ref}}$, we can take a given number of orbits $N_{\text{orbs}}$ around $t_{\text{ref}}$. We use the phase $\phi_{\text{gw}}$ to identifiy the relevant segment of the waveform since $\phi_{\text{gw}}$ changes by $\approx 4\pi$ over one orbit.
 
-<img width="606" height="344" alt="Screenshot 2025-10-30 at 3 30 14 PM" src="https://github.com/user-attachments/assets/6d7611f9-0e6d-4a06-bd5e-7e4a3cfebd5f" />
+<div align="center">
+<img width="600" height="300" alt="Screenshot 2025-10-30 at 3 30 14 PM" src="https://github.com/user-attachments/assets/6d7611f9-0e6d-4a06-bd5e-7e4a3cfebd5f" />
 
-<img width="606" height="515" alt="Screenshot 2025-10-31 at 10 37 30 AM" src="https://github.com/user-attachments/assets/e069c6c5-e12e-48b7-9d08-503e4f4b4d4f" />
+<img width="600" height="500" alt="Screenshot 2025-10-31 at 10 37 30 AM" src="https://github.com/user-attachments/assets/e069c6c5-e12e-48b7-9d08-503e4f4b4d4f" />
+</div>
 
 ### Reference frequency
 For measuring $e_{\text{gw}}$ at a reference frequency $f_{\text{ref}}$, selecting the relevant segment requires a map to go from $f_{\text{ref}}$ to the corresponding time $t_{\text{ref}}$ where $e_{\text{gw}}$ is to be measured. The issue is that such a one-to-one map is not available readily because the gravitational wave frequency $\omega_{\text{gw}}$ is not a monotonic function of time.

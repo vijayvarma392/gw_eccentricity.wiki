@@ -56,5 +56,5 @@ We compare how the $e_{\text{gw}}$ computation cost varies with the waveform len
 ### At the earliest time
 
 <div align="center">
-<img width="606" height="692" alt="Screenshot 2025-11-04 at 3 26 54 PM" src="https://github.com/user-attachments/assets/d07d4c96-bc7c-4cfc-95a2-5e330de6b632" />
+<img width="606" height="692" alt="Screenshot 2025-11-04 at 3 34 37 PM" src="https://github.com/user-attachments/assets/e5908548-d95e-42b2-bcbb-3dccdf38dba5" />
 </div>

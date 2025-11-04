@@ -1,3 +1,11 @@
+- [Long waveform can be expensive to compute $e_{\text{gw}}$](#long-waveform-can-be-expensive-to-compute--e---text-gw---)
+  * [Strategy to decrease computation time](#strategy-to-decrease-computation-time)
+    + [Reference time](#reference-time)
+    + [Reference frequency](#reference-frequency)
+- [Computation cost with SEOBNRv5EHM waveforms](#computation-cost-with-seobnrv5ehm-waveforms)
+  * [Computation cost vs waveform length](#computation-cost-vs-waveform-length)
+    + [At the earliest time](#at-the-earliest-time)
+
 # Long waveform can be expensive to compute $e_{\text{gw}}$
 For long waveforms, it could be too expensive to measure eccentricity $e_\text{gw}$ at a reference point (time or frequency). This is particularly true for methods such as `AmplitudeFits` which finds the extrema in data one by one making the computation time increase with the increasing number of extrema in the data.
 
@@ -40,4 +48,12 @@ We find the fit is very close to actual orbit average frequency.
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 11 25 51 AM" src="https://github.com/user-attachments/assets/25a4a67e-cfb1-4337-aa7f-3b1f3ad891c9" /> <br>
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 7 35 53 PM" src="https://github.com/user-attachments/assets/029ba5fd-8d7b-420a-bd6e-b6fed1f4b468" />
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 7 41 10 PM" src="https://github.com/user-attachments/assets/d12dfbce-39af-41a7-a94e-27f31f91c8ee" />
+</div>
+
+# Computation cost with SEOBNRv5EHM waveforms
+## Computation cost vs waveform length
+We compare how the $e_{\text{gw}}$ computation cost varies with the waveform length. For this exercise, we vary the starting frequency for waveform generation and obtain a set of waveforms with different lengths. We then compute the eccentricity at the earliest time/frequency and see how it varies with waveform length. We do this using full vs short segments.
+### At the earliest time
+<div align="center">
+<img width="606" height="692" alt="Screenshot 2025-11-04 at 10 26 53 AM" src="https://github.com/user-attachments/assets/68d6dd4f-1eb2-4bf1-b075-b18aefc3968c" />
 </div>

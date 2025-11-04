@@ -5,6 +5,7 @@
 - [Computation cost with SEOBNRv5EHM waveforms](#computation-cost-with-seobnrv5ehm-waveforms)
   * [Computation cost vs waveform length](#computation-cost-vs-waveform-length)
     + [At the earliest time](#at-the-earliest-time)
+    + [At the earliest frequency](#at-the-earliest-frequency)
 
 # Long waveform can be expensive to compute $e_{\text{gw}}$
 For long waveforms, it could be too expensive to measure eccentricity $e_\text{gw}$ at a reference point (time or frequency). This is particularly true for methods such as `AmplitudeFits` which finds the extrema in data one by one making the computation time increase with the increasing number of extrema in the data.
@@ -54,7 +55,15 @@ We find the fit is very close to actual orbit average frequency.
 ## Computation cost vs waveform length
 We compare how the $e_{\text{gw}}$ computation cost varies with the waveform length. For this exercise, we vary the starting frequency for waveform generation and obtain a set of waveforms with different lengths. We then compute the eccentricity at the earliest time/frequency and see how it varies with waveform length. We do this using full vs short segments.
 ### At the earliest time
+$e_{\text{gw}}$ is measured very near the start of the waveform. This plot shows how the computation cost varies with the length of the inspiral. When using the full waveform, the computation cost increases rapidly compared to using only a short segment of the waveform around the reference time. For short waveforms, the gain is small but still better than using full waveform while keeping the relative error $< 10^{-2}$%.
 
 <div align="center">
 <img width="606" height="692" alt="Screenshot 2025-11-04 at 3 34 37 PM" src="https://github.com/user-attachments/assets/e5908548-d95e-42b2-bcbb-3dccdf38dba5" />
+</div>
+
+### At the earliest frequency
+$e_{\text{gw}}$ is measured at the minimum allowed reference frequency. See [computing at a reference frequency](https://github.com/vijayvarma392/gw_eccentricity/wiki/Full-waveform-vs-short-segment/_edit#reference-frequency) for the steps to perform this using a short segment. This requires more steps compared to computing $e_{\text{gw}}$ at a reference time. Due to this, the speedup factor is not as impressive at in the case of measuring $e_{\text{gw}}$ at a reference times, but still a minimum speedup factor of 2 with relative error $< 10^{-2}$%.
+
+<div align="center">
+<img width="606" height="692" alt="Screenshot 2025-11-04 at 5 23 47 PM" src="https://github.com/user-attachments/assets/34c8ddcf-d304-421a-9f67-2dfcb030f508" />
 </div>

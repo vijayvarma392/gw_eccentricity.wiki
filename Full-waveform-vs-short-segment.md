@@ -54,6 +54,7 @@ We find the fit is very close to actual orbit average frequency.
 ## Computation cost vs waveform length
 We compare how the $e_{\text{gw}}$ computation cost varies with the waveform length. For this exercise, we vary the starting frequency for waveform generation and obtain a set of waveforms with different lengths. We then compute the eccentricity at the earliest time/frequency and see how it varies with waveform length. We do this using full vs short segments.
 ### At the earliest time
+
 <div align="center">
-<img width="606" height="692" alt="Screenshot 2025-11-04 at 10 26 53 AM" src="https://github.com/user-attachments/assets/68d6dd4f-1eb2-4bf1-b075-b18aefc3968c" />
+<img width="606" height="692" alt="Screenshot 2025-11-04 at 3 26 54 PM" src="https://github.com/user-attachments/assets/d07d4c96-bc7c-4cfc-95a2-5e330de6b632" />
 </div>

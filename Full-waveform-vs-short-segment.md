@@ -2,10 +2,13 @@
   * [Strategy to decrease computation time](#strategy-to-decrease-computation-time)
     + [Reference time](#reference-time)
     + [Reference frequency](#reference-frequency)
-- [Computation cost with SEOBNRv5EHM waveforms](#computation-cost-with-seobnrv5ehm-waveforms)
-  * [Computation cost vs waveform length](#computation-cost-vs-waveform-length)
+- [Computation cost with aligned-spin waveforms](computation-cost-with-aligned-spin-waveforms)
+  * [Computation cost with SEOBNRv5EHM waveforms](#computation-cost-with-seobnrv5ehm-waveforms)
     + [At the earliest time](#at-the-earliest-time)
     + [At the earliest frequency](#at-the-earliest-frequency)
+- [Computation cost with spin-precessing waveforms](#computation-cost-for-spin-precessing-waveforms)
+  * [NR waveform](#nr-waveform)
+  * [TEOBResumS-Dali waveforms](#teobresums-dali-waveforms)
 
 # Long waveform can be expensive to compute $e_{\text{gw}}$
 For long waveforms, it could be too expensive to measure eccentricity $e_\text{gw}$ at a reference point (time or frequency). This is particularly true for methods such as `AmplitudeFits` which finds the extrema in data one by one making the computation time increase with the increasing number of extrema in the data.
@@ -51,8 +54,8 @@ We find the fit is very close to actual orbit average frequency.
 <img width="400" height="350" alt="Screenshot 2025-10-31 at 7 41 10 PM" src="https://github.com/user-attachments/assets/d12dfbce-39af-41a7-a94e-27f31f91c8ee" />
 </div>
 
-# Computation cost with SEOBNRv5EHM waveforms
-## Computation cost vs waveform length
+# Computation cost with aligned-spin waveforms
+## Computation cost with SEOBNRv5EHM waveforms
 We compare how the $e_{\text{gw}}$ computation cost varies with the waveform length. For this exercise, we vary the starting frequency for waveform generation and obtain a set of waveforms with different lengths. We then compute the eccentricity at the earliest time/frequency and see how it varies with waveform length. We do this using full vs short segments.
 ### At the earliest time
 $e_{\text{gw}}$ is measured very near the start of the waveform. This plot shows how the computation cost varies with the length of the inspiral. When using the full waveform, the computation cost increases rapidly compared to using only a short segment of the waveform around the reference time. For short waveforms, the gain is small but still better than using full waveform while keeping the relative error $< 10^{-2}$%.
@@ -67,3 +70,7 @@ $e_{\text{gw}}$ is measured at the minimum allowed reference frequency. See [com
 <div align="center">
 <img width="606" height="692" alt="Screenshot 2025-11-04 at 5 23 47 PM" src="https://github.com/user-attachments/assets/34c8ddcf-d304-421a-9f67-2dfcb030f508" />
 </div>
+
+# Computation cost for spin-precessing waveforms
+## NR waveform
+## TEOBResumS-Dali waveforms

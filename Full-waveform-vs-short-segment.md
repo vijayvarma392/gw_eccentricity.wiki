@@ -10,7 +10,9 @@
     + [At the earliest frequency](#at-the-earliest-frequency)
 - [Computation cost for spin-precessing waveforms](#computation-cost-for-spin-precessing-waveforms)
   * [NR waveform](#nr-waveform)
+    + [At reference time](#at-reference-time-1)
   * [TEOBResumS-Dali waveforms](#teobresums-dali-waveforms)
+
 
 # Strategy to decrease computation time for long waveforms
 For long waveforms, it could be too expensive to measure eccentricity $e_\text{gw}$ at a reference point (time or frequency). This is particularly true for methods such as `AmplitudeFits` which finds the extrema in data one by one making the computation time increase with the increasing number of extrema in the data.
@@ -80,5 +82,12 @@ $e_{\text{gw}}$ is measured at the minimum allowed reference frequency. See [com
 # Computation cost for spin-precessing waveforms
 ## NR waveform
 We take an eccentric spin-precessing waveform and plot the computation time and relative error in eccentricity and mean anomaly. Since this waveform is not very long, it's hard to see how the computation time scales with the reference or frequency, but we get a hint of the relative error.
+### At reference time
+<div align="center">
+<img width="500" height="570" alt="Screenshot 2025-11-06 at 8 29 36 PM" src="https://github.com/user-attachments/assets/bd41c3fe-bd94-4465-95b8-27bf27d6c294" />
+<img width="500" height="570" alt="Screenshot 2025-11-06 at 8 36 55 PM" src="https://github.com/user-attachments/assets/fade2eb4-8ab9-45bf-a2dc-2ad6aa49e288" /><br>
+<img width="500" height="570" alt="Screenshot 2025-11-06 at 8 48 41 PM" src="https://github.com/user-attachments/assets/d06d9d9b-cc92-4795-ae64-fce258b64837" />
+<img width="500" height="570" alt="Screenshot 2025-11-06 at 8 45 06 PM" src="https://github.com/user-attachments/assets/99dc85f9-7fae-4101-8163-fba116c6cf15" />
+</div>
 
 ## TEOBResumS-Dali waveforms

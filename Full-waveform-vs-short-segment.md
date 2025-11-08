@@ -75,10 +75,11 @@ $e_{\text{gw}}$ is measured very near the start of the waveform. This plot shows
 </div>
 
 ### At the earliest frequency
-$e_{\text{gw}}$ is measured at the minimum allowed reference frequency. See [computing at a reference frequency](#reference-frequency) for the steps to perform this using a short segment. This requires more steps compared to computing $e_{\text{gw}}$ at a reference time. Due to this, the speedup factor is not as impressive as in the case of measuring $e_{\text{gw}}$ at a reference time, but we still get a minimum speedup factor of 2 with relative error $< 10^{-2}$%.
+$e_{\text{gw}}$ is measured at the minimum allowed reference frequency. See [computing at a reference frequency](#reference-frequency) for the steps to perform this using a short segment. This requires more steps compared to computing $e_{\text{gw}}$ at a reference time. We still get similar speedup factor with the relative error $< 10^{-2}$%.
 
 <div align="center">
-<img width="606" height="692" alt="Screenshot 2025-11-04 at 5 23 47 PM" src="https://github.com/user-attachments/assets/34c8ddcf-d304-421a-9f67-2dfcb030f508" />
+<img width="400" height="570" alt="Screenshot 2025-11-08 at 11 27 37 AM" src="https://github.com/user-attachments/assets/4ca8293b-8530-49c1-953b-eefb07eba407" />
+<img width="400" height="570" alt="Screenshot 2025-11-08 at 11 20 27 AM" src="https://github.com/user-attachments/assets/06ece77b-c2ad-4d5c-a075-4df382adad50" />
 </div>
 
 # Computation cost for spin-precessing waveforms

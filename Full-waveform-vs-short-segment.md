@@ -55,10 +55,8 @@ We take a long eccentric aligned-spin NR waveform and measure the computation co
 
 ### At reference frequency
 <div align="center">
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 11 30 49 AM" src="https://github.com/user-attachments/assets/902d2fce-94e7-49dc-9b1a-baaa4ae18c05" />
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 11 25 51 AM" src="https://github.com/user-attachments/assets/25a4a67e-cfb1-4337-aa7f-3b1f3ad891c9" /> <br>
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 7 35 53 PM" src="https://github.com/user-attachments/assets/029ba5fd-8d7b-420a-bd6e-b6fed1f4b468" />
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 7 41 10 PM" src="https://github.com/user-attachments/assets/d12dfbce-39af-41a7-a94e-27f31f91c8ee" />
+<img width="400" height="460" alt="Screenshot 2025-11-08 at 7 32 49 PM" src="https://github.com/user-attachments/assets/362f3ef6-e7c6-4c53-a47c-ee79eba4d306" />
+<img width="400" height="460" alt="Screenshot 2025-11-08 at 7 38 07 PM" src="https://github.com/user-attachments/assets/36eb15ad-af55-4977-982a-d783280ba6f9" />
 </div>
 
 ## Computation cost with SEOBNRv5EHM waveforms

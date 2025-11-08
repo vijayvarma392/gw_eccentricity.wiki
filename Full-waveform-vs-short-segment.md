@@ -70,7 +70,8 @@ We compare how the $e_{\text{gw}}$ computation cost varies with the waveform len
 $e_{\text{gw}}$ is measured very near the start of the waveform. This plot shows how the computation cost varies with the length of the inspiral. When using the full waveform, the computation cost increases rapidly compared to using only a short segment of the waveform around the reference time. For short waveforms, the gain is small but still better than using full waveform while keeping the relative error $< 10^{-2}$%.
 
 <div align="center">
-<img width="606" height="692" alt="Screenshot 2025-11-04 at 3 34 37 PM" src="https://github.com/user-attachments/assets/e5908548-d95e-42b2-bcbb-3dccdf38dba5" />
+<img width="502" height="717" alt="Screenshot 2025-11-08 at 10 48 22 AM" src="https://github.com/user-attachments/assets/946c5d2f-a0d3-401b-ae02-973065ca8aa9" />
+<img width="502" height="717" alt="Screenshot 2025-11-08 at 10 54 16 AM" src="https://github.com/user-attachments/assets/2b938227-674b-4b1d-a341-fa21cde01bfc" />
 </div>
 
 ### At the earliest frequency

@@ -49,11 +49,8 @@ We find the fit is very close to actual orbit average frequency.
 We take a long eccentric aligned-spin NR waveform and measure the computation cost and the relative error in eccentricity ($e_{\text{gw}}$) and mean anomaly ($l_{\text{gw}}$) at different reference time and frequency. 
 ### At reference time
 <div align="center">
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 10 37 30 AM" src="https://github.com/user-attachments/assets/e069c6c5-e12e-48b7-9d08-503e4f4b4d4f" />
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 10 48 18 AM" src="https://github.com/user-attachments/assets/f19f15e8-ee05-4bf1-aad0-8851a30e7f7a" /> <br>
-
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 7 27 55 PM" src="https://github.com/user-attachments/assets/07d74645-272a-4268-ae8b-1c9728640368" />
-<img width="400" height="350" alt="Screenshot 2025-10-31 at 7 24 14 PM" src="https://github.com/user-attachments/assets/af05378a-648b-4839-ba73-05f91212aae9" />
+<img width="400" height="460" alt="Screenshot 2025-11-08 at 7 16 24 PM" src="https://github.com/user-attachments/assets/b69f77ba-dfc9-484d-b396-d51fc5b8cb51" />
+<img width="400" height="460" alt="Screenshot 2025-11-08 at 7 22 27 PM" src="https://github.com/user-attachments/assets/555fb4ff-9282-449d-8d60-980aea7b157b" />
 </div>
 
 ### At reference frequency
